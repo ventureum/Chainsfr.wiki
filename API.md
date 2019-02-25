@@ -8,7 +8,7 @@ https://cr7j581ggh.execute-api.us-east-1.amazonaws.com/Prod
 
 * request
 
-```
+```json
 {
       clientId: [string],
       sender: [string], // sender email
