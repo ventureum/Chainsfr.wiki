@@ -22,7 +22,7 @@ https://cr7j581ggh.execute-api.us-east-1.amazonaws.com/Prod
 
 * response
 
-```
+```js
 {
       sender: [string], // sender email
       destination: [string], // destination email
@@ -38,7 +38,7 @@ https://cr7j581ggh.execute-api.us-east-1.amazonaws.com/Prod
 
 * request
 
-```
+```js
 {
   clientId: [string],
   receivingId: [string], // transfer id for receiver, required for accepting the transfer
@@ -48,7 +48,7 @@ https://cr7j581ggh.execute-api.us-east-1.amazonaws.com/Prod
 
 * response
 
-```
+```js
 {
       sender: [string], // sender email
       destination: [string], // destination email
@@ -66,7 +66,7 @@ https://cr7j581ggh.execute-api.us-east-1.amazonaws.com/Prod
 
 * request
 
-```
+```js
 {
   clientId: [string],
   sendingId: [string], // transfer id for sender, required for cancellation
@@ -76,7 +76,7 @@ https://cr7j581ggh.execute-api.us-east-1.amazonaws.com/Prod
 
 * response
 
-```
+```js
 {
       sender: [string], // sender email
       destination: [string], // destination email
