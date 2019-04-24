@@ -1,3 +1,11 @@
+# Stages
+
+### staging (Testnet)
+testnet.chainsfer.io
+
+### prod (Mainnet)
+chainsfer.io
+
 # Run locally
 
 ## Start ngrok
