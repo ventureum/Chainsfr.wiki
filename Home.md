@@ -1,10 +1,10 @@
 # Stages
 
 ### staging (Testnet)
-[testnet.chainsfer.io](testnet.chainsfer.io)
+[https://testnet.chainsfer.io](https://testnet.chainsfer.io)
 
 ### prod (Mainnet)
-[chainsfer.io](chainsfer.io)
+[https://chainsfer.io](https://chainsfer.io)
 
 # Run locally
 
