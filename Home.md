@@ -11,6 +11,7 @@
 ## Start ngrokFree
 ```
 wget https://raw.githubusercontent.com/timothywangdev/devEnv/master/ngrokFree.sh
+chmod +x ./ngrokFree.sh
 ```
 
 Start ngrokFree
