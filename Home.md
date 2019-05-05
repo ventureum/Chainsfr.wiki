@@ -36,4 +36,4 @@ See .env page for details
 npm start
 ```
 
-## Open ngrok **https** url to test 
+## Open ngrokFree **https** url to test 
