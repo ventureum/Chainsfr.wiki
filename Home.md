@@ -8,14 +8,18 @@
 
 # Run locally
 
-## Start ngrok
-Download **2.2.8** from [here](https://dl.equinox.io/ngrok/ngrok/stable/archive)
-
-Latest version expires after 24 hrs, version 2.2.8 does not expire.
-
-Start ngrok
+## Start ngrokFree
 ```
-./ngrok http 3000
+wget https://raw.githubusercontent.com/timothywangdev/devEnv/master/ngrokFree.sh
+```
+
+Start ngrokFree
+```sh
+./ngrokFree.sh [your name]
+
+# example
+#./ngrokFree.sh tim
+# this will start tunneling to https://tim.serveo.ventureum.io
 ```
 
 ## Install dependencies
