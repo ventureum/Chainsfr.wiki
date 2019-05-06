@@ -30,6 +30,7 @@ npm i
 
 ## Setup .env
 See .env page for details
+The default .env file should be sufficient for testing
 
 ## Start a local server
 ```
